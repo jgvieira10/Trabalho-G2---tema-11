@@ -1,0 +1,6 @@
+flask==3.0.3
+pandas==2.2.2
+matplotlib==3.9.0
+seaborn==1.0.0
+plotly==5.22.0
+openpyxl==3.1.5
